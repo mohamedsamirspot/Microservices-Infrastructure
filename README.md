@@ -15,6 +15,7 @@ These terraform components (modules and k8s-tools) can create the following so f
   - gha-runner
   - istio
   - karpenter
+  - keycloak
   - kube-downscaler
   - monitoring
     - blackbox-exporter
