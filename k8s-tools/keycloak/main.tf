@@ -169,6 +169,9 @@ resource "kubectl_manifest" "keycloak" {
         httpEnabled = true
         httpPort    = 8080
       }
+      hostname = {
+        strict = false
+      }
       bootstrapAdmin = {
         user = {
           secret = "keycloak-admin-secret"
